@@ -191,7 +191,7 @@ php -S 127.0.0.1:9058 -t public
 
 ## License
 This project is licensed under the Apache-2.0 open-source license.  
-Each ECShopX source file included in this distribution is licensed under the Apache License 2.0, together with the additional terms imposed by ShopeX.
+Each ECShopX source file included in this distribution is licensed under the Apache License 2.0.
 
 Open Software License (Apache 2.0) – Please see LICENSE.txt for the full text of the Apache 2.0 license.
 
