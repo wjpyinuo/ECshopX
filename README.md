@@ -200,7 +200,7 @@ We welcome contributions in all forms! Please read [CONTRIBUTING.md](CONTRIBUTIN
 
 ## Support
 * Documentation: Please refer to the [official documentation](https://doc.shopex.cn/ecshopx/docs/readme.html) first.
-* 🐛 Issue Reporting: Submit via [GitHub Issues].
+* 🐛 Issue Reporting: Submit via [Issues].
 
 ## Acknowledgments
 Thank you to all developers and users who have contributed to ECShopX!
