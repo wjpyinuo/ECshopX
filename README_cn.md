@@ -1,4 +1,4 @@
-<p align="center"><img width="600" height="auto" alt="logo2" src="logo.png" /></p>
+<p align="center"><img width="600" height="auto" alt="logo" src="logo.png" /></p>
 
 # 
 <p align="center"><a href="README.md">English</a> / 简体中文</p>

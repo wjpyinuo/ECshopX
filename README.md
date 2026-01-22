@@ -1,4 +1,4 @@
-<p align="center"><img width="600" height="auto" alt="logo2" src="logo.png" /></p>
+<p align="center"><img width="600" height="auto" alt="logo" src="logo.png" /></p>
 
 # 
 <p align="center">English / <a href="README_cn.md">简体中文</a></p>
@@ -188,6 +188,10 @@ Launch using 'php server'
 ```
 php -S 127.0.0.1:9058 -t public
 ```
+
+### The initial administrator account credentials for the system are:
+Username: admin  
+Password: Shopex123
 
 ## License
 This project is licensed under the Apache-2.0 open-source license.  
